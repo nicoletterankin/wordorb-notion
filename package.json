@@ -3,6 +3,10 @@
   "version": "1.0.0",
   "description": "WordOrb integration for Notion — vocabulary databases and daily word pages",
   "main": "notion-integration.js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nicoletterankin/wordorb-notion.git"
+  },
   "dependencies": {
     "@notionhq/client": "^2.2.0"
   }
